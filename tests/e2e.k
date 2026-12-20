@@ -11,5 +11,11 @@ fn main() {
 
     let tiny = visual_sankey::route_flows(1000, 1, 100);
     assert(tiny.ok && tiny.thickness == 1);
+    assert(visual_sankey::sankey_diagnostic(0) == "ok");
+    assert(visual_sankey::sankey_diagnostic(1) == "invalid_flow_or_canvas");
+    assert(visual_sankey::sankey_diagnostic(2) == "outflow_exceeds_inflow");
+    assert(visual_sankey::sankey_diagnostic(99) == "unknown_error");
+    let cov_r_1 = visual_sankey::route_flows(0, 25, 200);
+    assert(!cov_r_1.ok && cov_r_1.rc == 1);
     print("E2E OK");
 }
