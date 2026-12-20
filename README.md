@@ -1,6 +1,6 @@
 # k-visual-sankey
 
-K1371 · 流向图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1371 · 流向图 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 桑基流向图流量守恒与带状厚度计算器，校验节点入流与出流非负及流量平衡并按比例计算连线像素厚度。
 
@@ -11,7 +11,7 @@ K1371 · 流向图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import visual_sankey;`：
 
 ```sh
-k add kense-labs/k-visual-sankey --version "^0.1.0"
+k add kense-labs/k-visual-sankey --version "^0.1.1"
 k lock
 k audit
 ```
