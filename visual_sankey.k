@@ -1,7 +1,7 @@
 namespace visual_sankey;
 
 import std;
-import .internal.core;
+import .internal.visual_sankey_core;
 
 struct FlowRibbon {
     ok:        bool = false,
@@ -24,6 +24,6 @@ fn route_flows(flow_in: i64, flow_out: i64, avail_h: i64) -> FlowRibbon {
     if flow_out > flow_in {
         return FlowRibbon { ok: false, rc: 2, .. };
     }
-    let th = core::ribbon_px(flow_out, flow_in, avail_h);
+    let th = visual_sankey_core::ribbon_px(flow_out, flow_in, avail_h);
     return FlowRibbon { ok: true, rc: 0, thickness: th, residual: flow_in - flow_out };
 }
